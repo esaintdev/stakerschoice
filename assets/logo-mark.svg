@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 72" role="img" aria-labelledby="title">
+  <title id="title">Stakers Choice shield</title>
+  <path d="M32 2 59 12v22c0 17-10 29-27 36C15 63 5 51 5 34V12L32 2Z" fill="#07142f"/>
+  <path d="M32 8 53 16v18c0 13-7 23-21 29-14-6-21-16-21-29V16L32 8Z" fill="#e91e45"/>
+  <path d="M32 13 48 19v15c0 10-5 18-16 23-11-5-16-13-16-23V19l16-6Z" fill="#07142f"/>
+  <circle cx="32" cy="33" r="12" fill="#fff"/>
+  <path d="m32 24 5 4-2 6h-6l-2-6 5-4Zm-10 8 5 2 2 6-4 3c-2-3-3-7-3-11Zm20 0c0 4-1 8-3 11l-4-3 2-6 5-2ZM28 44h8l2 4c-2 1-4 2-6 2s-4-1-6-2l2-4Z" fill="#07142f"/>
+  <path d="M20 18h24" stroke="#f5c518" stroke-width="3" stroke-linecap="round"/>
+</svg>

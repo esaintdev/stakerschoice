@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07142f" />
+    <meta
+      name="description"
+      content="A modern football pools betting homepage concept for Stakers Choice."
+    />
+    <title>Stakers Choice — Football Pools</title>
+    <link rel="icon" href="./assets/logo-mark.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="trust-bar" aria-label="Platform notices">
+      <div class="shell trust-bar__inner">
+        <div class="trust-bar__items">
+          <span><strong>18+</strong> Play responsibly</span>
+          <span class="trust-bar__divider" aria-hidden="true"></span>
+          <span id="licence-short">Licensed pool betting</span>
+        </div>
+        <a id="support-link-top" href="#support">Need help? Contact support</a>
+      </div>
+    </div>
+
+    <header class="site-header" id="site-header">
+      <div class="shell site-header__inner">
+        <a class="brand" href="#" aria-label="Stakers Choice home">
+          <img src="./assets/logo-mark.svg" alt="" width="45" height="50" />
+          <span class="brand__copy">
+            <span class="brand__name">Stakers</span>
+            <span class="brand__name brand__name--accent">Choice</span>
+          </span>
+        </a>
+
+        <button
+          class="menu-button"
+          id="menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation">
+          <a href="#products">Pools</a>
+          <a href="#fixtures">Fixtures & Results</a>
+          <a href="#payouts">Payout Odds</a>
+          <a href="#winners">Winners</a>
+          <a href="#agents">Agents</a>
+          <a href="#support">Help</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="button button--ghost button--compact" id="login-link" href="#">Log in</a>
+          <a class="button button--primary button--compact" id="register-link" href="#">Create account</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__glow hero__glow--one" aria-hidden="true"></div>
+        <div class="hero__glow hero__glow--two" aria-hidden="true"></div>
+        <div class="pitch-lines" aria-hidden="true">
+          <span class="pitch-lines__circle"></span>
+          <span class="pitch-lines__box"></span>
+        </div>
+
+        <div class="shell hero__grid">
+          <div class="hero__copy reveal">
+            <div class="status-pill">
+              <span class="status-dot"></span>
+              <span id="hero-status">Loading current coupon…</span>
+            </div>
+            <h1 id="hero-title">Pick the draws.<br /><span>Build your pool.</span></h1>
+            <p id="hero-description">
+              Select this week’s football fixtures, choose your pool type and submit your stake before the coupon closes.
+            </p>
+            <div class="hero__actions">
+              <a class="button button--primary button--large" id="hero-stake-link" href="#products">
+                Stake this week
+                <span aria-hidden="true">→</span>
+              </a>
+              <a class="button button--on-dark button--large" href="#fixtures">View fixtures</a>
+            </div>
+            <div class="hero__proof" aria-label="Platform benefits">
+              <span><i aria-hidden="true">✓</i> Secure wallet</span>
+              <span><i aria-hidden="true">✓</i> Transparent odds</span>
+              <span><i aria-hidden="true">✓</i> Fast support</span>
+            </div>
+          </div>
+
+          <aside class="coupon-card reveal" aria-label="Current coupon details">
+            <div class="coupon-card__top">
+              <div>
+                <span class="eyebrow">Current coupon</span>
+                <h2 id="coupon-week">Week —</h2>
+              </div>
+              <span class="availability" id="coupon-availability">Checking…</span>
+            </div>
+
+            <div class="countdown" aria-label="Coupon closing countdown">
+              <span class="countdown__label">Coupon closes in</span>
+              <div class="countdown__units" id="countdown">
+                <div><strong>--</strong><small>Days</small></div>
+                <span>:</span>
+                <div><strong>--</strong><small>Hours</small></div>
+                <span>:</span>
+                <div><strong>--</strong><small>Mins</small></div>
+              </div>
+              <p id="coupon-close-time">Loading closing time…</p>
+            </div>
+
+            <dl class="coupon-stats">
+              <div>
+                <dt>Fixtures</dt>
+                <dd id="coupon-fixtures">—</dd>
+              </div>
+              <div>
+                <dt>Minimum stake</dt>
+                <dd id="coupon-min-stake">—</dd>
+              </div>
+              <div>
+                <dt>Top multiplier</dt>
+                <dd id="coupon-top-odd">—</dd>
+              </div>
+            </dl>
+
+            <a class="button button--ink button--full" id="coupon-link" href="#fixtures">
+              View complete coupon <span aria-hidden="true">→</span>
+            </a>
+          </aside>
+        </div>
+      </section>
+
+      <div class="announcement" id="announcement" role="status" hidden>
+        <div class="shell announcement__inner">
+          <span class="announcement__icon" aria-hidden="true">i</span>
+          <p id="announcement-text"></p>
+          <a id="announcement-link" href="#">Learn more</a>
+          <button id="announcement-close" type="button" aria-label="Dismiss announcement">×</button>
+        </div>
+      </div>
+
+      <section class="quick-actions section section--tight" aria-labelledby="quick-actions-title">
+        <div class="shell">
+          <h2 class="sr-only" id="quick-actions-title">Quick actions</h2>
+          <div class="quick-actions__grid" id="quick-actions-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="products" aria-labelledby="products-title">
+        <div class="shell">
+          <div class="section-heading section-heading--split reveal">
+            <div>
+              <span class="eyebrow eyebrow--red">Pools</span>
+              <h2 id="products-title">Choose how you want to play</h2>
+              <p>Explore active pools, compare the odds and enter the current coupon.</p>
+            </div>
+            <a class="text-link" id="all-pools-link" href="#">Explore all pools <span>→</span></a>
+          </div>
+          <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="fixtures" aria-labelledby="fixtures-title">
+        <div class="shell">
+          <div class="section-heading section-heading--split reveal">
+            <div>
+              <span class="eyebrow eyebrow--red">This week</span>
+              <h2 id="fixtures-title">Weekly fixtures</h2>
+              <p id="fixtures-subtitle">Approved pool fixtures for the current coupon.</p>
+            </div>
+            <div class="week-selector" aria-label="Current fixture week">
+              <button type="button" id="previous-week" aria-label="Previous week">←</button>
+              <span id="fixture-week">Week —</span>
+              <button type="button" id="next-week" aria-label="Next week">→</button>
+            </div>
+          </div>
+
+          <div class="fixture-panel reveal">
+            <div class="fixture-panel__meta">
+              <div>
+                <span>Coupon window</span>
+                <strong id="fixture-window">Loading…</strong>
+              </div>
+              <a class="button button--primary button--compact" id="fixture-stake-link" href="#products">Stake now</a>
+            </div>
+            <div class="fixture-list" id="fixture-list" role="table" aria-label="Weekly fixtures"></div>
+            <div class="fixture-panel__footer">
+              <p id="fixture-count">Loading fixtures…</p>
+              <a class="text-link" id="all-fixtures-link" href="#">View all fixtures <span>→</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="payouts" aria-labelledby="payouts-title">
+        <div class="shell payout-layout">
+          <div class="payout-copy reveal">
+            <span class="eyebrow eyebrow--red">Payout explorer</span>
+            <h2 id="payouts-title">Know the odds before you stake</h2>
+            <p>
+              Select a pool to see its current draw ranges and estimated payout multiplier. Published coupon rules always apply.
+            </p>
+            <div class="payout-tabs" id="payout-tabs" role="tablist" aria-label="Pool payout types"></div>
+            <div class="odds-list" id="odds-list" aria-live="polite"></div>
+            <a class="text-link" id="all-odds-link" href="#">View complete payout odds <span>→</span></a>
+          </div>
+
+          <div class="calculator reveal" aria-labelledby="calculator-title">
+            <div class="calculator__heading">
+              <span class="calculator__icon" aria-hidden="true">₦</span>
+              <div>
+                <span class="eyebrow">Estimate only</span>
+                <h3 id="calculator-title">Winnings calculator</h3>
+              </div>
+            </div>
+            <form id="calculator-form">
+              <label>
+                Pool type
+                <select id="calculator-pool"></select>
+              </label>
+              <label>
+                Number of draws
+                <input id="calculator-draws" type="number" min="1" inputmode="numeric" value="5" />
+              </label>
+              <label>
+                Stake amount
+                <span class="money-input"><span>₦</span><input id="calculator-stake" type="number" min="0" step="100" inputmode="decimal" value="1000" /></span>
+              </label>
+            </form>
+            <div class="calculation-result">
+              <span>Estimated return</span>
+              <strong id="calculated-return">₦0</strong>
+              <small id="calculation-note">Select valid values to calculate.</small>
+            </div>
+            <p class="fine-print">This is an estimate. Final payouts depend on the official result and rules for the selected coupon.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--ink" aria-labelledby="how-title">
+        <div class="shell">
+          <div class="section-heading section-heading--light reveal">
+            <span class="eyebrow eyebrow--gold">How it works</span>
+            <h2 id="how-title">From signup to payout in four clear steps</h2>
+          </div>
+          <ol class="steps" id="steps-list"></ol>
+        </div>
+      </section>
+
+      <section class="section" id="winners" aria-labelledby="winners-title">
+        <div class="shell">
+          <div class="section-heading section-heading--split reveal">
+            <div>
+              <span class="eyebrow eyebrow--red">Proof, not promises</span>
+              <h2 id="winners-title">Verified winners</h2>
+              <p>Only approved, traceable payout records appear here.</p>
+            </div>
+            <a class="text-link" id="winners-link" href="#">View winners’ wall <span>→</span></a>
+          </div>
+          <div id="winners-content" class="winners-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section--soft" aria-labelledby="trust-title">
+        <div class="shell">
+          <div class="section-heading reveal">
+            <span class="eyebrow eyebrow--red">Play with clarity</span>
+            <h2 id="trust-title">Built around trust and control</h2>
+          </div>
+          <div class="trust-grid" id="trust-grid"></div>
+        </div>
+      </section>
+
+      <section class="agent-banner" id="agents" aria-labelledby="agent-title">
+        <div class="shell agent-banner__inner">
+          <div class="agent-banner__visual" aria-hidden="true">
+            <span class="agent-banner__ring"></span>
+            <span class="agent-banner__card agent-banner__card--one">AGENT</span>
+            <span class="agent-banner__card agent-banner__card--two">WEEKLY POOLS</span>
+          </div>
+          <div class="agent-banner__copy reveal">
+            <span class="eyebrow eyebrow--gold">Agent network</span>
+            <h2 id="agent-title">Grow your business as a pool betting agent</h2>
+            <p id="agent-description">Help customers place stakes and manage your activity through one agent platform.</p>
+            <div class="agent-banner__actions">
+              <a class="button button--primary button--large" id="agent-register-link" href="#">Become an agent</a>
+              <a class="button button--on-dark button--large" id="agent-login-link" href="#">Agent login</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="support" aria-labelledby="faq-title">
+        <div class="shell faq-layout">
+          <div class="section-heading reveal">
+            <span class="eyebrow eyebrow--red">Help centre</span>
+            <h2 id="faq-title">Questions before you stake?</h2>
+            <p>Get clear answers about coupons, results, wallet funding and withdrawals.</p>
+            <a class="button button--ink" id="support-link" href="#">Contact support</a>
+          </div>
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="shell footer__grid">
+        <div class="footer__about">
+          <a class="brand brand--footer" href="#" aria-label="Stakers Choice home">
+            <img src="./assets/logo-mark.svg" alt="" width="45" height="50" />
+            <span class="brand__copy">
+              <span class="brand__name">Stakers</span>
+              <span class="brand__name brand__name--accent">Choice</span>
+            </span>
+          </a>
+          <p id="legal-summary">Loading company information…</p>
+          <div class="responsible-badge"><strong>18+</strong><span>Play responsibly.<br />Betting is not an investment.</span></div>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <a href="#">About us</a>
+          <a href="#winners">Winners</a>
+          <a href="#agents">Become an agent</a>
+          <a href="#support">Contact</a>
+        </div>
+        <div>
+          <h3>Play</h3>
+          <a href="#products">Pools</a>
+          <a href="#fixtures">Fixtures & Results</a>
+          <a href="#payouts">Payout Odds</a>
+          <a href="#payouts">Calculate winnings</a>
+        </div>
+        <div>
+          <h3>Legal & help</h3>
+          <a href="#">Terms & conditions</a>
+          <a href="#">Privacy policy</a>
+          <a href="#">Responsible gaming</a>
+          <a id="footer-support-link" href="#">Customer support</a>
+        </div>
+      </div>
+      <div class="shell footer__bottom">
+        <p id="copyright">© Stakers Choice</p>
+        <p id="footer-address"></p>
+      </div>
+    </footer>
+
+    <a class="support-fab" id="support-fab" href="#" aria-label="Chat with customer support">
+      <span aria-hidden="true">?</span>
+    </a>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./config.js"></script>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

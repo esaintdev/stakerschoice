@@ -1,0 +1,246 @@
+{
+  "brand": {
+    "name": "Stakers Choice"
+  },
+  "company": {
+    "licenceShort": "Licensed pool betting",
+    "legalSummary": "Stakers Choice Limited operates a football pool betting platform in Nigeria. Users are responsible for complying with the gaming laws that apply in their location.",
+    "address": "148 Oron Road, Uyo, Akwa Ibom State"
+  },
+  "links": {
+    "login": "https://tegatips.com/logs/signin.php",
+    "register": "https://tegatips.com/logs/signup.php",
+    "stake": "https://tegatips.com/account/general_draws.php?map=general_draws",
+    "pools": "https://tegatips.com/account/features.php?map=features",
+    "fixtures": "https://tegatips.com/fixtures.php",
+    "payoutOdds": "https://tegatips.com/payment_odds.php",
+    "winners": "https://tegatips.com/winners.php",
+    "agentRegister": "https://tegatips.com/become_agent.php",
+    "agentLogin": "https://tegatips.com/logs/signin_agent.php",
+    "support": "https://tegatips.com/contact_us.php",
+    "whatsapp": "https://wa.me/2349076277056?text=Hello+Stakerschoice%2C+I+need+assistance."
+  },
+  "currentCoupon": {
+    "id": "week-07-2026",
+    "label": "Week 07",
+    "status": "Open",
+    "opensAt": "2026-08-16T00:00:00+01:00",
+    "closesAt": "2026-08-17T15:00:00+01:00",
+    "fixtureCount": 49,
+    "minimumStake": null,
+    "currency": "NGN",
+    "topMultiplier": 300
+  },
+  "announcements": [
+    {
+      "id": "week-07-open",
+      "message": "Week 07 is open. Review the current coupon and submit your stake before the closing time.",
+      "linkLabel": "View coupon",
+      "link": "https://tegatips.com/fixtures.php",
+      "active": true
+    }
+  ],
+  "quickActions": [
+    {
+      "title": "Stake now",
+      "description": "Enter the current weekly coupon",
+      "icon": "↗",
+      "link": "https://tegatips.com/account/general_draws.php?map=general_draws"
+    },
+    {
+      "title": "Check results",
+      "description": "View current and previous weeks",
+      "icon": "✓",
+      "link": "https://tegatips.com/fixtures.php"
+    },
+    {
+      "title": "Calculate winnings",
+      "description": "Estimate returns from published odds",
+      "icon": "₦",
+      "link": "#payouts"
+    },
+    {
+      "title": "Fund wallet",
+      "description": "Add funds to your betting account",
+      "icon": "+",
+      "link": "https://tegatips.com/account/recharge.php"
+    }
+  ],
+  "products": [
+    {
+      "id": "general-draws",
+      "name": "General Draws",
+      "description": "Select your draw predictions from the complete weekly football coupon.",
+      "minimumStake": null,
+      "topMultiplier": 300,
+      "available": true,
+      "link": "https://tegatips.com/account/general_draws.php?map=general_draws"
+    },
+    {
+      "id": "nap-7",
+      "name": "Nap 7 Draws",
+      "description": "Choose seven draw predictions from the weekly coupon when this pool is active.",
+      "minimumStake": null,
+      "topMultiplier": 300,
+      "available": false,
+      "link": "#"
+    },
+    {
+      "id": "under-2",
+      "name": "Under 2",
+      "description": "Play the published draw ranges using the current Under 2 payout table.",
+      "minimumStake": null,
+      "topMultiplier": 40,
+      "available": true,
+      "link": "https://tegatips.com/account/general_draws.php?map=general_draws"
+    },
+    {
+      "id": "under-3",
+      "name": "Under 3",
+      "description": "Choose your draws with payout multipliers reaching up to 300 to 1.",
+      "minimumStake": null,
+      "topMultiplier": 300,
+      "available": true,
+      "link": "https://tegatips.com/account/general_draws.php?map=general_draws"
+    },
+    {
+      "id": "under-4",
+      "name": "Under 4",
+      "description": "Review the current ranges and build your weekly pool entry.",
+      "minimumStake": null,
+      "topMultiplier": 200,
+      "available": true,
+      "link": "https://tegatips.com/account/general_draws.php?map=general_draws"
+    },
+    {
+      "id": "under-5",
+      "name": "Under 5",
+      "description": "A higher-multiplier pool with ranges controlled by the published odds.",
+      "minimumStake": null,
+      "topMultiplier": 320,
+      "available": true,
+      "link": "https://tegatips.com/account/general_draws.php?map=general_draws"
+    }
+  ],
+  "fixtures": {
+    "pagination": {
+      "previous": null,
+      "next": null
+    },
+    "preview": [
+      { "position": 1, "home": "Bristol C.", "away": "Millwall", "result": null, "status": "Upcoming" },
+      { "position": 2, "home": "Charlton", "away": "Derby", "result": null, "status": "Upcoming" },
+      { "position": 3, "home": "Middlesbro", "away": "Lincoln", "result": null, "status": "Upcoming" },
+      { "position": 4, "home": "Norwich", "away": "West Brom", "result": null, "status": "Upcoming" },
+      { "position": 5, "home": "Portsmouth", "away": "Q.P.R.", "result": null, "status": "Upcoming" },
+      { "position": 6, "home": "Stoke", "away": "Swansea", "result": null, "status": "Upcoming" }
+    ]
+  },
+  "payouts": [
+    {
+      "id": "under-2",
+      "name": "Under 2",
+      "ranges": [
+        { "label": "1–5", "min": 1, "max": 5, "multiplier": 40 },
+        { "label": "6–8", "min": 6, "max": 8, "multiplier": 20 },
+        { "label": "9–10", "min": 9, "max": 10, "multiplier": 12 },
+        { "label": "11–12", "min": 11, "max": 12, "multiplier": 8 },
+        { "label": "13–14", "min": 13, "max": 14, "multiplier": 7 },
+        { "label": "15–16", "min": 15, "max": 16, "multiplier": 5 },
+        { "label": "17–18", "min": 17, "max": 18, "multiplier": 4 },
+        { "label": "19 & above", "min": 19, "max": null, "multiplier": 3 }
+      ]
+    },
+    {
+      "id": "under-3",
+      "name": "Under 3",
+      "ranges": [
+        { "label": "1–5", "min": 1, "max": 5, "multiplier": 300 },
+        { "label": "6–8", "min": 6, "max": 8, "multiplier": 130 },
+        { "label": "9–10", "min": 9, "max": 10, "multiplier": 110 },
+        { "label": "11–12", "min": 11, "max": 12, "multiplier": 65 },
+        { "label": "13–14", "min": 13, "max": 14, "multiplier": 33 },
+        { "label": "15–16", "min": 15, "max": 16, "multiplier": 15 },
+        { "label": "17–18", "min": 17, "max": 18, "multiplier": 10 },
+        { "label": "19 & above", "min": 19, "max": null, "multiplier": 5 }
+      ]
+    },
+    {
+      "id": "under-4",
+      "name": "Under 4",
+      "ranges": [
+        { "label": "1–8", "min": 1, "max": 8, "multiplier": 200 },
+        { "label": "9–10", "min": 9, "max": 10, "multiplier": 180 },
+        { "label": "11–12", "min": 11, "max": 12, "multiplier": 140 },
+        { "label": "13–14", "min": 13, "max": 14, "multiplier": 80 },
+        { "label": "15–16", "min": 15, "max": 16, "multiplier": 40 },
+        { "label": "17–18", "min": 17, "max": 18, "multiplier": 20 },
+        { "label": "19 & above", "min": 19, "max": null, "multiplier": 10 }
+      ]
+    },
+    {
+      "id": "under-5",
+      "name": "Under 5",
+      "ranges": [
+        { "label": "1–8", "min": 1, "max": 8, "multiplier": 320 },
+        { "label": "9–10", "min": 9, "max": 10, "multiplier": 260 },
+        { "label": "11–12", "min": 11, "max": 12, "multiplier": 180 },
+        { "label": "13–14", "min": 13, "max": 14, "multiplier": 140 },
+        { "label": "15–16", "min": 15, "max": 16, "multiplier": 100 },
+        { "label": "17–18", "min": 17, "max": 18, "multiplier": 30 },
+        { "label": "19 & above", "min": 19, "max": null, "multiplier": 20 }
+      ]
+    },
+    {
+      "id": "under-6",
+      "name": "Under 6",
+      "ranges": [
+        { "label": "1–8", "min": 1, "max": 8, "multiplier": 480 },
+        { "label": "9–10", "min": 9, "max": 10, "multiplier": 400 },
+        { "label": "11–12", "min": 11, "max": 12, "multiplier": 300 },
+        { "label": "13–14", "min": 13, "max": 14, "multiplier": 200 },
+        { "label": "15–16", "min": 15, "max": 16, "multiplier": 150 },
+        { "label": "17–18", "min": 17, "max": 18, "multiplier": 80 },
+        { "label": "19 & above", "min": 19, "max": null, "multiplier": 50 }
+      ]
+    }
+  ],
+  "howItWorks": [
+    { "title": "Create an account", "description": "Register and complete the required account details." },
+    { "title": "Fund your wallet", "description": "Add money using an approved payment method." },
+    { "title": "Choose your pool", "description": "Review the coupon and select your draw predictions." },
+    { "title": "Stake and collect", "description": "Submit before closing and withdraw eligible winnings." }
+  ],
+  "winners": [],
+  "trustPoints": [
+    { "icon": "✓", "title": "Clear payout odds", "description": "Review the current multiplier ranges before submitting a stake." },
+    { "icon": "₦", "title": "Wallet funding", "description": "Fund and manage your betting balance through your account." },
+    { "icon": "24", "title": "Customer support", "description": "Get assistance through the platform’s approved support channels." },
+    { "icon": "18+", "title": "Responsible gaming", "description": "The service is restricted to adults and should be used responsibly." }
+  ],
+  "agent": {
+    "description": "Help customers place stakes and manage your activity through one dedicated agent platform."
+  },
+  "faqs": [
+    {
+      "question": "How does football pool betting work?",
+      "answer": "Select the matches you predict will finish as draws, choose an available pool and submit your stake before the coupon closes. Your payout depends on the official results and the published multiplier range."
+    },
+    {
+      "question": "When does the weekly coupon close?",
+      "answer": "The exact closing date and time appear on the current coupon card. Coupon times should always be supplied by the platform’s live coupon data."
+    },
+    {
+      "question": "How are estimated winnings calculated?",
+      "answer": "The calculator multiplies the stake amount by the current multiplier that applies to the selected pool and draw range. It is an estimate; official payout rules apply."
+    },
+    {
+      "question": "How do I fund my wallet?",
+      "answer": "Sign in to your account, open the wallet or funding page and choose one of the payment methods currently enabled by the platform."
+    },
+    {
+      "question": "How do I check previous results?",
+      "answer": "Open Fixtures & Results and choose the required week. Completed matches should display their approved result and status."
+    }
+  ]
+}
